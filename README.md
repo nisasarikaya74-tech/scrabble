@@ -18,10 +18,6 @@ Tkinter (inclus par défaut avec la plupart des installations Python).
 
 Fichiers de données : Le programme nécessite les fichiers lettres.txt et littre.txt à la racine du dossier.
 
-Guide d'installation:
-Cloner le dépôt :
-
-https://github.com/votre-utilisateur/scrabble-python.git
 
 Lancement du jeu :
 Exécutez simplement le fichier principal :
